@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://yukizamasd.github.io//sitemap.xml
+Sitemap: https://testsd.github.io//sitemap.xml
